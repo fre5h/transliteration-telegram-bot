@@ -1,25 +1,28 @@
 # Transliteration Telegram Bot
 
-This is a source code of [@transliteration_ua_bot](https://t.me/transliteration_ua_bot)
-
 [![Build Status](https://img.shields.io/github/actions/workflow/status/fre5h/transliteration-telegram-bot/ci.yml?branch=main&style=flat-square)](https://github.com/fre5h/transliteration-telegram-bot/actions?query=workflow%3ACI+branch%3Amain+)
-[![CodeCov](https://img.shields.io/codecov/c/github/fre5h/transliteration-telegram-bot.svg?style=flat-square)](https://codecov.io/github/fre5h/transliteration-telegram-bot)
-[![Go Report Card](https://goreportcard.com/badge/github.com/fre5h/transliteration-telegram-bot?style=flat-square)](https://goreportcard.com/report/github.com/fre5h/transliteration-telegram-bot)
-[![License](https://img.shields.io/github/license/fre5h/transliteration-telegram-bot?style=flat-square)](https://pkg.go.dev/github.com/fre5h/transliteration-telegram-bot)
 
-## Requirements 🧐
+This is a source code of [https://t.me/transliteration_ua_bot](https://t.me/transliteration_ua_bot)
 
-* GO >= 1.20
+This bot transliterates Ukrainian text into Latin by [rules](https://zakon.rada.gov.ua/laws/show/55-2010-%D0%BF#Text) of the Cabinet of Ministers of Ukraine №55 dated January 27, 2010.
+
+The bot runs as an AWS Lambda behind a Function URL, and receives updates through a Telegram webhook.
+
+## Requirements
+
+* GO >= 1.27
 * [Transliteration GO library](https://github.com/fre5h/transliteration-go)
 
-## Info ℹ️
+## Build
 
-Ukrainian-to-latin transliteration is done by [rules](https://zakon.rada.gov.ua/laws/show/55-2010-%D0%BF#Text) of the Cabinet of Ministers of Ukraine №55 dated January 27, 2010.
+```sh
+make test
+make aws_lambda              # archive.zip with the bootstrap binary (linux/arm64)
+make aws_lambda ARCH=amd64   # the same for an x86_64 function
+```
 
-## Example 👀
+## Example
 
 ![example](https://github.com/fre5h/transliteration-telegram-bot/blob/main/example.gif)
 
-## Contributing 🤝
-
-See [CONTRIBUTING](https://github.com/fre5h/transliteration-telegram-bot/blob/master/.github/CONTRIBUTING.md) file.
+> 🧠 Fully written by humans
