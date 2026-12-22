@@ -42,7 +42,7 @@ func (c TelegramHttpClient) SendTextMessageToChat(chatId int, text string) (stri
 		return "", fmt.Errorf("error when posting text to the chat: %s", err.Error())
 	}
 
-	if 200 != response.StatusCode {
+	if response.StatusCode != 200 {
 		return "", fmt.Errorf("status code of response is: %d", response.StatusCode)
 	}
 

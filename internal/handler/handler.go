@@ -27,7 +27,7 @@ func (h LambdaHandler) HandleLambdaRequest(request events.LambdaFunctionURLReque
 		return createLambdaResponse(http.StatusInternalServerError, "Error on unmarshal json")
 	}
 
-	if 0 == update.UpdateId {
+	if update.UpdateId == 0 {
 		return createLambdaResponse(http.StatusBadRequest, "Update id of 0 indicates failure to parse incoming update")
 	}
 
