@@ -1,6 +1,50 @@
-<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="800" height="400" fill="#0057B8"/>
-<rect y="400" width="800" height="400" fill="#FFD700"/>
-<path d="M394.085 302.6C394.085 321.4 388.152 335.733 376.285 345.6C364.418 355.467 347.552 360.4 325.685 360.4C303.818 360.4 286.885 355.467 274.885 345.6C263.018 335.733 257.085 321.4 257.085 302.6V220.4H301.285V302C301.285 309.733 303.352 315.933 307.485 320.6C311.618 325.133 317.618 327.4 325.485 327.4C333.352 327.4 339.352 325.067 343.485 320.4C347.752 315.733 349.885 309.6 349.885 302V220.4H394.085V302.6ZM509.051 358L503.251 338.6H455.051L449.251 358H404.051L454.251 220.4H505.651L555.851 358H509.051ZM464.251 307.8H494.051L479.651 258.8H478.851L464.251 307.8Z" fill="#FFD700"/>
-<path d="M82.8664 438.4H127.066V540.8H197.666V576H82.8664V438.4ZM308.465 576L302.665 556.6H254.465L248.665 576H203.465L253.665 438.4H305.065L355.265 576H308.465ZM263.665 525.8H293.465L279.065 476.8H278.265L263.665 525.8ZM437.262 473.6V576H393.062V473.6H347.862V438.4H482.262V473.6H437.262ZM504.398 576V438.4H548.598V576H504.398ZM678.532 576L620.732 509.2V576H580.132V438.4H618.732L676.532 506.2V438.4H717.132V576H678.532Z" fill="#0057B8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="ibg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F3F80"/><stop offset="1" stop-color="#08254F"/></linearGradient>
+    <linearGradient id="iblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A80E0"/><stop offset="1" stop-color="#0057B8"/></linearGradient>
+    <linearGradient id="iyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE34F"/><stop offset="1" stop-color="#FFC400"/></linearGradient>
+    <clipPath id="ishape"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#ishape)">
+    <rect width="512" height="512" fill="url(#ibg)"/>
+    <g fill="#FFFFFF" fill-opacity="0.07">
+      <rect x="118" y="24" width="88" height="88" rx="16"/>
+      <rect x="212" y="24" width="88" height="88" rx="16"/>
+      <rect x="306" y="24" width="88" height="88" rx="16"/>
+      <rect x="24" y="118" width="88" height="88" rx="16"/>
+      <rect x="118" y="118" width="88" height="88" rx="16"/>
+      <rect x="212" y="118" width="88" height="88" rx="16"/>
+      <rect x="306" y="118" width="88" height="88" rx="16"/>
+      <rect x="400" y="118" width="88" height="88" rx="16"/>
+      <rect x="24" y="212" width="88" height="88" rx="16"/>
+      <rect x="118" y="212" width="88" height="88" rx="16"/>
+      <rect x="212" y="212" width="88" height="88" rx="16"/>
+      <rect x="306" y="212" width="88" height="88" rx="16"/>
+      <rect x="400" y="212" width="88" height="88" rx="16"/>
+      <rect x="24" y="306" width="88" height="88" rx="16"/>
+      <rect x="118" y="306" width="88" height="88" rx="16"/>
+      <rect x="212" y="306" width="88" height="88" rx="16"/>
+      <rect x="306" y="306" width="88" height="88" rx="16"/>
+      <rect x="400" y="306" width="88" height="88" rx="16"/>
+      <rect x="118" y="400" width="88" height="88" rx="16"/>
+      <rect x="212" y="400" width="88" height="88" rx="16"/>
+      <rect x="306" y="400" width="88" height="88" rx="16"/>
+    </g>
+  </g>
+  <g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(118 118)"><rect width="88" height="88" rx="16" fill="url(#iblue)"/><path d="M24 20V47C24 62 33 70 44 70C55 70 64 62 64 47V20" stroke="#FFD700"/>
+      <text x="10" y="22" font-size="16" font-weight="700" fill="#FFD700" fill-opacity="0.6" stroke="none" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">1</text>
+    </g>
+    <g transform="translate(24 212)"><rect width="88" height="88" rx="16" fill="#FFFFFF"/><path d="M28 19V69H62" stroke="#0B2F63"/>
+      <text x="10" y="22" font-size="16" font-weight="700" fill="#0B2F63" fill-opacity="0.6" stroke="none" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">2</text>
+    </g>
+    <g transform="translate(118 212)"><rect width="88" height="88" rx="16" fill="url(#iyellow)"/><path d="M22 69L44 19L66 69M30.5 52H57.5" stroke="#0A4A9C"/>
+    </g>
+    <g transform="translate(212 212)"><rect width="88" height="88" rx="16" fill="#FFFFFF"/><path d="M22 19H66M44 19V69" stroke="#0B2F63"/>
+    </g>
+    <g transform="translate(306 212)"><rect width="88" height="88" rx="16" fill="#FFFFFF"/><path d="M44 19V69M33 19H55M33 69H55" stroke="#0B2F63"/>
+    </g>
+    <g transform="translate(400 212)"><rect width="88" height="88" rx="16" fill="#FFFFFF"/><path d="M25 69V19L63 69V19" stroke="#0B2F63"/>
+    </g>
+  </g>
 </svg>
